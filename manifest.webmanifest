@@ -1,0 +1,16 @@
+{
+  "name": "RIO CITY RP",
+  "short_name": "RIO CITY",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090510",
+  "theme_color": "#17002d",
+  "icons": [
+    {
+      "src": "assets/rio-city-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

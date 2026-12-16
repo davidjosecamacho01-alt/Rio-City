@@ -1,0 +1,17 @@
+RIO CITY RP - Aplicación web instalable
+
+Servidor configurado: 135.148.164.122:23424
+Discord: https://discord.gg/AdrvgqQp2
+
+CONTENIDO
+- Aplicación web adaptable a móvil y PC (PWA).
+- Icono y pantalla principal con el logo morado generado.
+- Botón para intentar abrir un cliente Android que admita el esquema samp://.
+- Copiar IP del servidor.
+- Acceso al Discord.
+
+IMPORTANTE
+Esta entrega es el proyecto fuente de la versión web instalable (PWA), no un APK Android firmado.
+Para instalarla como aplicación, publica la carpeta en un hosting HTTPS (por ejemplo Netlify) y abre el enlace en Chrome Android; menú ⋮ > Instalar aplicación / Añadir a pantalla de inicio.
+El botón JUGAR intenta abrir samp://135.148.164.122:23424. La apertura depende del cliente SA-MP instalado y compatible. No se puede confirmar el estado online desde esta página sin una API de consulta compatible.
+Para generar un APK nativo se necesita empaquetar esta web con Android Studio/Capacitor y firmar el APK.
